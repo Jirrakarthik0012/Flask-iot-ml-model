@@ -26,6 +26,7 @@ def generate():
     accuracy_score(y_test, y_ai)
 
 
-    pickle.dump(ai, open('ai.pkl'), 'wb')
+    pickle.dump(ai, open('ai.pkl', 'wb'))
+
 
     print('created ai.pkl file.... successfully')
